@@ -6,3 +6,6 @@ Target: Yaesu VX-8DR. Cable candidate: Valley RPC-Y8R-UF, seven-pin MIC/SP to US
 4. Before attaching radio, verify exact VX-8DR manual clone instructions and cable vendor guidance; do not probe pins or apply external voltage. Radio off when attaching cable.
 5. Establish read-only CHIRP baseline after protocol and bench gates; save private original image and hash. No upload until separate write gate.
 Acceptance: macOS and Arch each detect same cable consistently; physical communication is separate. Record actual output in evidence register. If missing port, inspect driver and permissions, stop before radio attachment.
+
+## Community-derived negative checks
+See [forum crosswalk](../research/ham_forums.md). Distinguish absent cable, access denied and radio timeout. Test a direct USB port before hubs, inspect battery and connector, and start host receive before radio clone-out. Do not factory reset or reprogram USB chips to troubleshoot. Record actual results.
