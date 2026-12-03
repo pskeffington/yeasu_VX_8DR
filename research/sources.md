@@ -16,3 +16,6 @@ Scope: channel-list programming only; macOS and Arch Linux. Firmware modificatio
 | S11 | [ArchWiki serial access](https://wiki.archlinux.org/title/Working_with_the_serial_console) | uucp group guidance |
 
 Acquire manuals locally from manufacturer or mirror; record SHA256 and exact edition; do not redistribute copyrighted PDFs without permission. No binary downloads were performed in this pass. Verify model label before cable purchase. Do not infer GR compatibility.
+
+## VX-8DR target lock
+User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](docs/ARCHITECTURE.md) and [bench](docs/BENCH.md).
