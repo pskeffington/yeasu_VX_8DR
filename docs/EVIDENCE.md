@@ -19,3 +19,6 @@ User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate
 
 ## P03-A community review — REVIEW
 Eight source records and ten failure modes crosswalked in [research/ham_forums.md](../research/ham_forums.md), commit `420e0d5dc6aa0ece5f413df735dca81066d32cec4eb607160a2af67e10793306`. Historical anecdotal evidence only; one mailing-list thread accessible only via indexed excerpt. No physical validation or Arch-specific successful clone established.
+
+## P04-A — static protocol review
+Pinned upstream commit 55d8fd4c0bb17fb1035292b302a5f3589b25181f. Ten claims crosswalked in [research/vx8dr_protocol.md](../research/vx8dr_protocol.md). P04 transport implementation and hardware gates remain pending; license review and serial framing verification required.
