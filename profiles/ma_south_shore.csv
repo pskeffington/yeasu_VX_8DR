@@ -1,0 +1,32 @@
+memory,label,rx_hz,mode,service,offset_hz,ctcss_tenths_hz,banks,source_ids,verification
+001,2M CALL,146520000,FM,amateur,0,,01;06,S1,documented
+002,70CM CALL,446000000,FM,amateur,0,,01;06,S1,documented
+003,220 SIMPLEX,223500000,FM,amateur,0,,01;06,S1,documented
+004,6M SIMPLEX,52525000,FM,amateur,0,,01;06,S1,documented
+005,MARINE 16,156800000,FM,receive_only,,,01;18,S2,documented
+006,AIR GUARD,121500000,AM,receive_only,,,01;20,S3,documented
+007,UHF GUARD,243000000,AM,receive_only,,,01;20,S3,documented
+008,USCG 22A,157100000,FM,receive_only,,,01;18,S2,documented
+009,WX BOSTON,162475000,FM,receive_only,,,01;17,S4,documented
+010,WX HYANNIS,162550000,FM,receive_only,,,01;17,S4,documented
+011,MARINE 06,156300000,FM,receive_only,,,18,S2,documented
+012,MARINE 13,156650000,FM,receive_only,,,18,S2,documented
+013,WX 162400,162400000,FM,receive_only,,,17,S4,documented
+014,WX 162425,162425000,FM,receive_only,,,17,S4,documented
+015,WX 162450,162450000,FM,receive_only,,,17,S4,documented
+016,WX 162500,162500000,FM,receive_only,,,17,S4,documented
+017,WX 162525,162525000,FM,receive_only,,,17,S4,documented
+018,RACES 2B,145390000,FM,amateur,-600000,670,02;03;12,S5;S7,operator_pending
+019,RACES 2A,147000000,FM,amateur,,670,03,S5,operator_pending
+020,RACES 2C,146955000,FM,amateur,,885,03;05;13,S5;S6,operator_pending
+021,RACES 2D,146865000,FM,amateur,,1462,03,S5,operator_pending
+022,PLYMOUTH,146685000,FM,amateur,-600000,1318,01;02;05;12,S6;S7;S8,operator_pending
+023,WX BOSTON RPT,145230000,FM,amateur,,885,05;11,S6,operator_pending
+024,WX WALPOLE,146895000,FM,amateur,,1230,05,S6,operator_pending
+025,WX WALTHAM,146640000,FM,amateur,,1365,05;11,S6,operator_pending
+026,WX FALMOUTH,147375000,FM,amateur,,1109,05;13,S6,operator_pending
+027,WX DANVERS,145470000,FM,amateur,,1365,05,S6,operator_pending
+028,NORWELL,145250000,FM,amateur,,770,02;12,S7,operator_pending
+029,BRIDGEWATER,147180000,FM,amateur,,670,02;12,S7,operator_pending
+030,PLYMOUTH 220,224040000,FM,amateur,,797,02;09;12,S9,operator_pending
+031,PLYMOUTH 2,147315000,FM,amateur,,670,02;12,S9,operator_pending
