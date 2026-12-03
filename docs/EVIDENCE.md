@@ -26,3 +26,6 @@ Pinned upstream commit 55d8fd4c0bb17fb1035292b302a5f3589b25181f. Ten claims cros
 
 ## P04-B implementation
 Commit fd29cf00da0069fbf1d8d4b103d5fee2f62a12081d1797b9c8c1f39ccc8bb50c. No dependencies added. `command -v cargo; command -v rustc` returned exit 1 with no output. Compilation and test execution remain pending. Receiver is mock-only, no serial I/O, no upload, no real timers or echo handling. Stored Hz is raw BCD kHz multiplied by 1000, not corrected fractional channel spacing. Next: run cargo test and review on both target hosts; verify serial framing and deadline/echo policies before physical transport. 
+
+## P07-A — independent channel profile research (REVIEW)
+31 candidate records, 31 distinct receive frequencies, 24 bank definitions. Source register in [profiles/README.md](../profiles/README.md). 17 documented and 14 operator-pending rows. No radio import or write performed. All repeater operating status and missing offsets require confirmation. Receive-only policy is not a validated radio inhibit. P04–P06 hardware gates remain unchanged.
