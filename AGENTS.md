@@ -1,6 +1,6 @@
 # Radio programming engineering task force
 
-Objective: native Linux-first, offline-capable Yaesu VX-8 family memory programming and backup. Rust is the proposed implementation language, subject to architecture review. Do not assume VX-8R, VX-8DR and VX-8GR interchangeability. No firmware flashing or transmit restriction bypass in scope.
+Objective: native macOS and Arch Linux, offline-capable Yaesu VX-8 family memory programming and backup. Rust is the proposed implementation language, subject to architecture review. Do not assume VX-8R, VX-8DR and VX-8GR interchangeability. No firmware flashing or transmit restriction bypass in scope.
 
 ## Roles and ownership
 - ENG-01 Chief systems engineer: architecture, integration and interface contracts.
@@ -11,8 +11,8 @@ Objective: native Linux-first, offline-capable Yaesu VX-8 family memory programm
 - ENG-06 Rust engineer: core library and CLI.
 - ENG-07 Desktop engineer: memory grid, validation and diff preview.
 - ENG-08 Data engineer: typed channel schema, CSV, backups and manifests.
-- ENG-09 APRS specialist: model-specific settings, privacy-safe defaults.
-- ENG-10 Firmware researcher: revision compatibility; no firmware modification.
+- ENG-09 Channel-list specialist: bank management and CSV interoperability; APRS deferred.
+- ENG-10 Compatibility engineer: model-specific memory layouts only; firmware research excluded.
 - ENG-11 Security engineer: untrusted input, write interlocks, threat model.
 - ENG-12 Compliance engineer: SPDX, dependency inventory, source provenance.
 - ENG-13 QA engineer: fixtures, negative tests, bench evidence and acceptance.
@@ -21,3 +21,6 @@ Objective: native Linux-first, offline-capable Yaesu VX-8 family memory programm
 
 ## Codex contract
 Read docs/ROADMAP.md first. Execute one ready pass at a time. Record commands, actual results, commit, limitations and status in docs/EVIDENCE.md. Never report hardware validation from simulated tests. Preserve unknown bytes. No device write until model identity, backup integrity, offline roundtrip and human approval gates pass. Do not transmit during programming tests. Do not upload private radio images or APRS identifiers. Prefer minimal dependencies; audit licenses before adoption. Independent review is required before enabling writes. Do not claim independent agents ran unless their outputs exist.
+
+## Scope update — 2026-12-03
+Channel lists only on macOS and Arch Linux. No firmware work or APRS configuration. See [source register](research/sources.md) and [host setup](docs/HOST_SETUP.md). Preferred cable candidate RPC-Y8R-UF for R/DR only; verify actual model before purchase. Hardware acceptance pending.
