@@ -1,6 +1,6 @@
 # Phased engineering roadmap
 
-Statuses: READY, NOT STARTED, BLOCKED, REVIEW, ACCEPTED. Initial state: P01 REVIEW (sources indexed; model/cable and local manual archive pending); all later passes NOT STARTED. Every pass records source refs, commands, result and reviewer. Failure stops dependent passes; preserve original images and revert unaccepted code.
+Statuses: READY, NOT STARTED, BLOCKED, REVIEW, ACCEPTED. Initial state: P01 REVIEW (sources indexed; VX-8DR confirmed; physical cable and local manual archive pending); P02 REVIEW (bootstrap committed, tests pending); P03 REVIEW (checklist drafted, bench pending); P04-P12 NOT STARTED. Every pass records source refs, commands, result and reviewer. Failure stops dependent passes; preserve original images and revert unaccepted code.
 
 | Pass | Owner / reviewer | Deliverable | Acceptance gate |
 |---|---|---|---|
@@ -21,3 +21,6 @@ P01 precedes P02/P03; P04 depends on P02/P03; P05-P09 sequential; P10 may begin 
 
 ## Scope update — 2026-12-03
 Channel lists only on macOS and Arch Linux. No firmware work or APRS configuration. See [source register](../research/sources.md) and [host setup](HOST_SETUP.md). Preferred cable candidate RPC-Y8R-UF for R/DR only; verify actual model before purchase. Hardware acceptance pending.
+
+## VX-8DR target lock
+User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](ARCHITECTURE.md) and [bench](BENCH.md).
