@@ -27,3 +27,6 @@ User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate
 
 ## P04-B incremental status
 REVIEW: `src/lib.rs` offline validator, BCD and mock state machine committed. Run `cargo test` on both targets before acceptance. Physical P03 and P04 transport remain blocked; no timers/echo policy or device access implemented. P06 offline parser work may proceed after mock review, but no hardware claims.
+
+## P07-A independent profile work
+REVIEW: source-tracked South Shore CSV and 24 bank definitions in profiles/. P07-A can proceed offline without bypassing P04–P06 gates. Next: validate schema, source references, bank capacity, duplicates and transmit policy; reject incomplete repeaters for hardware export. Verify actual radio receive-only behavior and preserve original image before any writes.
