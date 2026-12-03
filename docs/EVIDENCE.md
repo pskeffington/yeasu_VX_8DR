@@ -7,7 +7,8 @@ Initial state: fresh repository; no code, protocol captures, hardware tests or v
 | P01 | REVIEW | research/sources.md and docs/HOST_SETUP.md committed; sources indexed | VX-8DR confirmed by user; physical cable and local PDF archive pending |
 | P02 | REVIEW | Cargo.toml, src/main.rs, docs/ARCHITECTURE.md committed | Compilation and host tests pending |
 | P03 | REVIEW | docs/BENCH.md checklist | Physical cable, manual archive and bench evidence pending |
-| P04-P12 | NOT STARTED | None | Prerequisite gates |
+| P04-B | REVIEW | src/lib.rs: offline validator and simulated receiver; 14 new tests authored | Rust toolchain unavailable in current execution environment; tests not run; physical transport pending |
+| P05-P12 | NOT STARTED | None | Prerequisite gates |
 
 For each pass append date, commit, scope, source URL and pinpoint, command, observed result, fixture hash where appropriate, reviewer, defects and acceptance decision. Keep actual radio dumps and personal identifiers out of Git.
 
@@ -22,3 +23,6 @@ Eight source records and ten failure modes crosswalked in [research/ham_forums.m
 
 ## P04-A — static protocol review
 Pinned upstream commit 55d8fd4c0bb17fb1035292b302a5f3589b25181f. Ten claims crosswalked in [research/vx8dr_protocol.md](../research/vx8dr_protocol.md). P04 transport implementation and hardware gates remain pending; license review and serial framing verification required.
+
+## P04-B implementation
+Commit fd29cf00da0069fbf1d8d4b103d5fee2f62a12081d1797b9c8c1f39ccc8bb50c. No dependencies added. `command -v cargo; command -v rustc` returned exit 1 with no output. Compilation and test execution remain pending. Receiver is mock-only, no serial I/O, no upload, no real timers or echo handling. Stored Hz is raw BCD kHz multiplied by 1000, not corrected fractional channel spacing. Next: run cargo test and review on both target hosts; verify serial framing and deadline/echo policies before physical transport. 
