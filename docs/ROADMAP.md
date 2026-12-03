@@ -1,6 +1,6 @@
 # Phased engineering roadmap
 
-Statuses: READY, NOT STARTED, BLOCKED, REVIEW, ACCEPTED. Initial state: P01 READY; all later passes NOT STARTED. Every pass records source refs, commands, result and reviewer. Failure stops dependent passes; preserve original images and revert unaccepted code.
+Statuses: READY, NOT STARTED, BLOCKED, REVIEW, ACCEPTED. Initial state: P01 REVIEW (sources indexed; model/cable and local manual archive pending); all later passes NOT STARTED. Every pass records source refs, commands, result and reviewer. Failure stops dependent passes; preserve original images and revert unaccepted code.
 
 | Pass | Owner / reviewer | Deliverable | Acceptance gate |
 |---|---|---|---|
@@ -14,7 +14,10 @@ Statuses: READY, NOT STARTED, BLOCKED, REVIEW, ACCEPTED. Initial state: P01 READ
 | P08 Write safety | ENG-11 / ENG-13 | docs/WRITE_GATE.md | Dry-run diff, model match, verified backup, explicit confirmation, validated bounds, recovery plan; bench operator approval |
 | P09 Hardware roundtrip | ENG-03 / ENG-13 | local bench report | One reversible memory edit, readback verification and restore under operator supervision; no intentional RF transmission |
 | P10 Desktop UI | ENG-07 / ENG-13 | apps/desktop | Import/export, offline editing, diff preview, clear failure messages; writes gated |
-| P11 APRS and variants | ENG-09 / ENG-10 | docs/COMPATIBILITY.md | Per-model fixture and physical validation; unsupported features disabled; location identifiers private |
+| P11 Channel lists and variants | ENG-09 / ENG-10 | docs/COMPATIBILITY.md | Per-model fixture and physical validation; unsupported features disabled; location identifiers private |
 | P12 Release | ENG-15 / ENG-12 | release checklist | Clean build, test logs, license/SBOM review, documented supported hardware and limitations |
 
 P01 precedes P02/P03; P04 depends on P02/P03; P05-P09 sequential; P10 may begin offline after P07; P11 requires independent variant evidence; P12 requires accepted scope. No unsupported model write. Never use firmware flashing as a recovery assumption.
+
+## Scope update — 2026-12-03
+Channel lists only on macOS and Arch Linux. No firmware work or APRS configuration. See [source register](../research/sources.md) and [host setup](HOST_SETUP.md). Preferred cable candidate RPC-Y8R-UF for R/DR only; verify actual model before purchase. Hardware acceptance pending.
