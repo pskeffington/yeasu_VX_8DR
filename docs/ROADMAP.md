@@ -24,3 +24,6 @@ Channel lists only on macOS and Arch Linux. No firmware work or APRS configurati
 
 ## VX-8DR target lock
 User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](ARCHITECTURE.md) and [bench](BENCH.md).
+
+## P04-B incremental status
+REVIEW: `src/lib.rs` offline validator, BCD and mock state machine committed. Run `cargo test` on both targets before acceptance. Physical P03 and P04 transport remain blocked; no timers/echo policy or device access implemented. P06 offline parser work may proceed after mock review, but no hardware claims.
