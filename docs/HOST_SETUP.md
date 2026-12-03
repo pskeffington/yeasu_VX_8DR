@@ -22,3 +22,6 @@ Use current CHIRP as an independent reference tool, not a runtime dependency. Se
 
 ## Engineering
 Native Rust CLI first: list ports, read image, inspect, export CSV, import/diff offline, then guarded upload. Build for both Mac architectures as available and Arch x86_64; actual host tests required. Use integer Hz, model-specific constraints and preserve all non-channel bytes except documented integrity fields. Defer APRS, firmware research and general settings. Treat clone transport as full-image transfer where required, not firmware flashing.
+
+## VX-8DR target lock
+User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](ARCHITECTURE.md) and [bench](BENCH.md).
