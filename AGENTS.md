@@ -1,6 +1,6 @@
 # Radio programming engineering task force
 
-Objective: native macOS and Arch Linux, offline-capable Yaesu VX-8 family memory programming and backup. Rust is the proposed implementation language, subject to architecture review. Do not assume VX-8R, VX-8DR and VX-8GR interchangeability. No firmware flashing or transmit restriction bypass in scope.
+Objective: native macOS and Arch Linux, offline-capable Yaesu VX-8DR memory programming and backup. Rust is the proposed implementation language, subject to architecture review. Do not assume VX-8R, VX-8DR and VX-8GR interchangeability. No firmware flashing or transmit restriction bypass in scope.
 
 ## Roles and ownership
 - ENG-01 Chief systems engineer: architecture, integration and interface contracts.
@@ -24,3 +24,6 @@ Read docs/ROADMAP.md first. Execute one ready pass at a time. Record commands, a
 
 ## Scope update — 2026-12-03
 Channel lists only on macOS and Arch Linux. No firmware work or APRS configuration. See [source register](research/sources.md) and [host setup](docs/HOST_SETUP.md). Preferred cable candidate RPC-Y8R-UF for R/DR only; verify actual model before purchase. Hardware acceptance pending.
+
+## VX-8DR target lock
+User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](docs/ARCHITECTURE.md) and [bench](docs/BENCH.md).
