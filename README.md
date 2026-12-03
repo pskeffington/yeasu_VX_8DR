@@ -21,3 +21,5 @@ Channel lists only on macOS and Arch Linux. No firmware work or APRS configurati
 
 ## VX-8DR target lock
 User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](docs/ARCHITECTURE.md) and [bench](docs/BENCH.md).
+
+- [Amateur radio forum evidence and troubleshooting crosswalk](research/ham_forums.md)
