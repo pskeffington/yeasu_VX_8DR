@@ -4,10 +4,15 @@ Initial state: fresh repository; no code, protocol captures, hardware tests or v
 
 | Pass | Status | Evidence | Blocker |
 |---|---|---|---|
-| P01 | REVIEW | research/sources.md and docs/HOST_SETUP.md committed; sources indexed | Exact model and cable unconfirmed; local PDF archive pending |
-| P02-P12 | NOT STARTED | None | Prerequisite gates |
+| P01 | REVIEW | research/sources.md and docs/HOST_SETUP.md committed; sources indexed | VX-8DR confirmed by user; physical cable and local PDF archive pending |
+| P02 | REVIEW | Cargo.toml, src/main.rs, docs/ARCHITECTURE.md committed | Compilation and host tests pending |
+| P03 | REVIEW | docs/BENCH.md checklist | Physical cable, manual archive and bench evidence pending |
+| P04-P12 | NOT STARTED | None | Prerequisite gates |
 
 For each pass append date, commit, scope, source URL and pinpoint, command, observed result, fixture hash where appropriate, reviewer, defects and acceptance decision. Keep actual radio dumps and personal identifiers out of Git.
 
 ## Scope update — 2026-12-03
 Channel lists only on macOS and Arch Linux. No firmware work or APRS configuration. See [source register](../research/sources.md) and [host setup](HOST_SETUP.md). Preferred cable candidate RPC-Y8R-UF for R/DR only; verify actual model before purchase. Hardware acceptance pending.
+
+## VX-8DR target lock
+User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](ARCHITECTURE.md) and [bench](BENCH.md).
