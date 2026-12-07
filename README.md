@@ -10,6 +10,7 @@ A practical guide to setting up, programming, backing up and organizing memories
 | Connect the radio to a computer | [Hardware and host setup](docs/HOST_SETUP.md) |
 | Install programming software | [CHIRP downloads](https://chirpmyradio.com/projects/chirp/wiki/Download) |
 | Back up and verify the radio | [Connection and bench checklist](docs/BENCH.md) |
+| Program memories, banks and scans | [Memory programming guide](docs/MEMORY_PROGRAMMING.md) |
 | Organize local frequencies | [Channel profiles](profiles/README.md) |
 | Diagnose programming and memory problems | [Troubleshooting and owner reports](research/ham_forums.md) |
 
@@ -91,6 +92,8 @@ See the manufacturer's cloning procedure (printed page 135), the [CHIRP beginner
 A standard channel can belong to several banks. Removing a bank membership does not delete the underlying memory. Masking a memory is distinct from erasing it; channel 1 cannot be masked. See the operating manual, printed pages 46–54.
 
 Edit a working copy of the downloaded image. Check each channel's receive frequency, mode, duplex or split, offset, tone settings, label, scan/skip state and bank membership. Do not infer missing repeater parameters. Keep continuously transmitting weather channels out of routine mixed scans.
+
+See the [memory programming and scanning guide](docs/MEMORY_PROGRAMMING.md) for keypad operation, CHIRP field definitions, bank recall and profile review.
 
 ### Channel profiles
 
