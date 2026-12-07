@@ -35,3 +35,6 @@ Source matrix commit `c32810008fab44fd7f96a803876ba68573632aede0c695fa470240eeca
 
 ## P03-B — Owner feedback and programmer regressions (2026-12-07, REVIEW)
 Commit `28979ae6e0bc2aaa3281b054734dd55ab9d972c89c331d28341e08083423b016`: [research/ham_forums.md](../research/ham_forums.md) expanded by H09–H20 and FM11–FM18. Readback confirmed 20 unique source IDs and eight new proposed cases. Duplicate reports and related-model evidence labeled; two direct thread access failures; no independent Arch success or verified Colt45 guide. No code, driver changes, radio image acquisition or hardware execution. Next: upstream fix provenance and synthetic regression fixtures. P03/P04 physical gate and all write gates unchanged.
+
+## P03-C — Memory lifecycle and scan organization (2026-12-07, REVIEW)
+Commit `ef32ed972a794af6308b877272400622b86c2fff0022c832eeab60bfc9fc1224`: [forum matrix](../research/ham_forums.md) extended with H21–H27 (six new URLs, one additional review segment) and FM19–FM24. Readback confirmed 27 unique evidence IDs and 14 unique tabulated regression cases (FM11–FM24). Manual masking page rendered and inspected; two screenshots unavailable. GPS serial experiment is not clone validation. No code changes, binary acquisition or hardware tests. Modern host clone validation, Colt45 attribution, patch provenance and hardware/write gates remain pending.
