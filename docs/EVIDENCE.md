@@ -38,3 +38,6 @@ Commit `28979ae6e0bc2aaa3281b054734dd55ab9d972c89c331d28341e08083423b016`: [rese
 
 ## P03-C — Memory lifecycle and scan organization (2026-12-07, REVIEW)
 Commit `ef32ed972a794af6308b877272400622b86c2fff0022c832eeab60bfc9fc1224`: [forum matrix](../research/ham_forums.md) extended with H21–H27 (six new URLs, one additional review segment) and FM19–FM24. Readback confirmed 27 unique evidence IDs and 14 unique tabulated regression cases (FM11–FM24). Manual masking page rendered and inspected; two screenshots unavailable. GPS serial experiment is not clone validation. No code changes, binary acquisition or hardware tests. Modern host clone validation, Colt45 attribution, patch provenance and hardware/write gates remain pending.
+
+## P03-D — CHIRP baseline (2026-12-07, REVIEW)
+Commit `815dd3e234e163b54f8d7d543f05d7b45475cb0b56f7ac5bca99ccd2d3a3bd07`; [host setup](HOST_SETUP.md) reviewed and read back. CHIRP official support, Linux AppImage and clone workflow verified from project documentation. Upstream ref `6d04bd6e67feb454bb1d8abeaa780889a6aed8dd`: both driver blobs match P04-A. Operator reports cable in transit. No CHIRP installation, serial enumeration, hardware testing, code reuse or upload performed. P03/P04/P08 gates remain unchanged.
