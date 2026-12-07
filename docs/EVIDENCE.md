@@ -41,3 +41,6 @@ Commit `ef32ed972a794af6308b877272400622b86c2fff0022c832eeab60bfc9fc1224`: [foru
 
 ## P03-D — CHIRP baseline (2026-12-07, REVIEW)
 Commit `815dd3e234e163b54f8d7d543f05d7b45475cb0b56f7ac5bca99ccd2d3a3bd07`; [host setup](HOST_SETUP.md) reviewed and read back. CHIRP official support, Linux AppImage and clone workflow verified from project documentation. Upstream ref `6d04bd6e67feb454bb1d8abeaa780889a6aed8dd`: both driver blobs match P04-A. Operator reports cable in transit. No CHIRP installation, serial enumeration, hardware testing, code reuse or upload performed. P03/P04/P08 gates remain unchanged.
+
+## P07-B — Practical memory programming guide (2026-12-07, REVIEW)
+Baseline `9d4df7bbb537dd434661f5a077cb7db77bb48fe7ca48097b53d9bda81d38699a`; chapter commit `432cd91c30951eefcfe527801d7cd6a2e01abc460be61c6eb523f74e9fc51e17`. [Memory programming guide](MEMORY_PROGRAMMING.md) adds keypad storage, CHIRP field semantics, bank operation, scan selection and offline profile review. Manual mirror rendered pp. 47, 54, 64; p. 53 screenshot unavailable, extracted text/indexed descriptions used. Static CSV inspection: 31 candidates, 17 documented, 14 pending, 13 receive-only, 12 amateur rows missing offset; two weather channels also belong to PRIORITY. No dataset changes, hardware tests or export; write gates unchanged.
