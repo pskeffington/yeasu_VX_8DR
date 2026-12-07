@@ -32,3 +32,6 @@ Commit fd29cf00da0069fbf1d8d4b103d5fee2f62a12081d1797b9c8c1f39ccc8bb50c. No depe
 
 ## P01-B — manufacturer and programmer literature expansion (2026-12-07, REVIEW)
 Source matrix commit `c32810008fab44fd7f96a803876ba68573632aede0c695fa470240eeca247c45`. Five new source records S12–S16 and seven source segments S03-A01–A07 in [research/sources.md](../research/sources.md); existing community records preserved. Readback verified 23 unique source/segment identifiers. Manual archive, full rendered-page verification, Colt45 attribution, serial framing and physical bench remain pending. No code, device changes or hardware tests.
+
+## P03-B — Owner feedback and programmer regressions (2026-12-07, REVIEW)
+Commit `28979ae6e0bc2aaa3281b054734dd55ab9d972c89c331d28341e08083423b016`: [research/ham_forums.md](../research/ham_forums.md) expanded by H09–H20 and FM11–FM18. Readback confirmed 20 unique source IDs and eight new proposed cases. Duplicate reports and related-model evidence labeled; two direct thread access failures; no independent Arch success or verified Colt45 guide. No code, driver changes, radio image acquisition or hardware execution. Next: upstream fix provenance and synthetic regression fixtures. P03/P04 physical gate and all write gates unchanged.
