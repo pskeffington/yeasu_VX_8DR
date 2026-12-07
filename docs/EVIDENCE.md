@@ -29,3 +29,6 @@ Commit fd29cf00da0069fbf1d8d4b103d5fee2f62a12081d1797b9c8c1f39ccc8bb50c. No depe
 
 ## P07-A — independent channel profile research (REVIEW)
 31 candidate records, 31 distinct receive frequencies, 24 bank definitions. Source register in [profiles/README.md](../profiles/README.md). 17 documented and 14 operator-pending rows. No radio import or write performed. All repeater operating status and missing offsets require confirmation. Receive-only policy is not a validated radio inhibit. P04–P06 hardware gates remain unchanged.
+
+## P01-B — manufacturer and programmer literature expansion (2026-12-07, REVIEW)
+Source matrix commit `c32810008fab44fd7f96a803876ba68573632aede0c695fa470240eeca247c45`. Five new source records S12–S16 and seven source segments S03-A01–A07 in [research/sources.md](../research/sources.md); existing community records preserved. Readback verified 23 unique source/segment identifiers. Manual archive, full rendered-page verification, Colt45 attribution, serial framing and physical bench remain pending. No code, device changes or hardware tests.
