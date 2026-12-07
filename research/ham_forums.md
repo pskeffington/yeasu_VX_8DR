@@ -70,3 +70,44 @@ These are proposed acceptance cases, not executed tests.
 ### Evidence boundaries / next research
 
 Twelve source records added; H09/H10 explicitly linked as duplicate reports, H14/H15 are related-model evidence. No public radio-image files copied to Git, no private identifiers harvested, no physical tests or code changes. Two community threads (H14/H19) could not be opened directly. No controlled current Arch success, exact cable SKU for H16, or verified Colt45 guide established. Next: pin the upstream #1735/#12649 fixes and compare against the existing protocol crosswalk, then catalog privacy-safe synthetic fixture requirements. Hardware and write gates remain blocked.
+
+## P03-C — Memory lifecycle, scan organization and legacy programmer feedback (2026-12-07)
+
+Baseline main: `fc523b407db08fcf35598a888ef44be95f0d9db9580111e2522755e843c5ef45`. Retain H01–H20; add new sources and pinpoint extensions without double-counting earlier threads.
+
+| ID | Source / date / locator | Finding | Evidence and limitation |
+|---|---|---|---|
+| H21 | [WorldwideDX: Missing Memory Name menu](https://www.worldwidedx.com/threads/vx-8dr-label-memories-set-modeitem-53-why-no-53-available-p-50-us-manual.57511/), 2010-05-14, posts 1, 5–7 | Owner could not access menu 53; turning off Extended Menu (35), suggested by a VX-8R owner, restored it on the DR. | Full thread inspected; original DR owner confirmed resolution. Manual S03, printed p137, explains menu masking. No physical reproduction. |
+| H22 | [WorldwideDX: Delete channels from memory](https://www.worldwidedx.com/threads/yaesu-vx-8dr-how-to-delete-channels-from-memory.94534/), 2011-02-27–28, posts 1–3 | Owner confused removal from a bank with removal from the primary memory register; replies describe masking and spreadsheet-like bulk editing. | Full thread inspected. Masking is reversible, not equivalent to deletion, corroborated by S03 printed p52. Claim about RT Systems rewriting the image is anecdotal. |
+| H23 | [RT Systems support: VX-8 error when scanning](https://rtsystems.freshdesk.com/support/solutions/articles/72000579283-vx-8-error-when-scanning), modified 2024-07-01 | Vendor reports reproducing MS Error on a VX-8G bank with every member skipped; enabling scan for some members restored scanning. | Indexed support article; direct open failed. Related-model customer case, not DR bench proof; DR manual p64 supports empty scan-selection error. |
+| H24 | [Reddit: Chirp, VX-8DR, Settings blank after clone to PC](https://www.reddit.com/r/HamRadio/comments/exgnzg), 2020-02-02–06 | Owner reported successful memory download with blank settings; confusion over distinct R and DR models. | Indexed discussion, direct open failed; no repair documented. Symptom resembles H13 but no identity or common root cause established. |
+| H25 | [G4HFQ FTBVX8 details, authorized static archive](https://millerm.org/amateur_radio/software/g4hfq.co.uk/ftbvx8.htm), archive dated 2021-06-12 | Developer documents separate Japanese/non-Japanese and G/non-G builds; backup, sorting, duplicate reports, cut/copy/paste, banks and CSV interchange. Windows XP through 10 historically tested; COM or D2XX interface. | Full product documentation inspected. Historical developer claim, not macOS/Arch compatibility. Help link inaccessible. No binaries obtained. |
+| H26 | [Taylor J. Meek: Reverse Engineering the Yaesu VX-8DR GPS Interface](https://lingnik.com/2013/02/09/reverse-engineering-yaesu-vx-8dr-gps-interface/), 2013-02-09, section Yaesu VX-8DR Serial Interface | Author reports using Maxton RPC-Y8R-UF with FTDI 3.3 V signaling and seven-pin top connector for serial communication. | Full article inspected; GPS experiment only, not a successful memory clone. GPS serial configuration must not be substituted for clone configuration in C02. No GPS development in scope. |
+| H27 | [eHam VX-8DR reviews](https://www.eham.net/reviews/view-product/9029), 2021-03-30–31, owner reviews | One experienced owner considers menu system manageable; another reports numerous features and overwhelming menu count. | New review segments of existing H05 page, not a distinct publication; indexed excerpt only. Opposing usability experiences should be represented. |
+
+### Existing-source extensions (no additional independent source count)
+
+- H16, WorldwideDX review post 1: operator reports inconsistent menu save controls, differing ease of keypad versus bulk programming, and a preference for single receive when audio is weak. Preserve the subjective nature of those observations; do not treat audio differences as measured performance.
+- H01, CHIRP mailing list, reply dated 2017-12-28: a participant suggests a mic/headphone adapter. No successful outcome established; do not adopt this as a verified cable instruction.
+- H12, CHIRP #1735: report includes comparison of keypad-created and CSV-generated images and SDR observation of frequency deviation. No attachments acquired; maintain requirement for separate approved RF validation.
+
+### Manufacturer crosswalk (S03; printed page / PDF page)
+
+- S03 printed 52 / PDF 54, Masking Memories: rendered page inspected. Masking preserves hidden data, except channel 1 cannot be masked; storing over a masked slot can destroy the previous record. This resolves H22's distinction.
+- S03 printed 137 / PDF 139, Masking the Set Mode Items: extracted text inspected; screenshot failed. Extended Menu controls hidden menu items, consistent with H21.
+- S03 printed 64–67 / PDF 66–69, Memory Scanning: extracted text inspected; screenshot for PDF 69 failed. Distinguish all-channel, label-prefix, band, preferential and bank-link scans. SKIP does not erase a channel. Empty matching set may cause MS ERR. Bank membership and linked-bank selection differ. H23's precise all-skipped bank reproduction remains G-specific.
+
+### Proposed acceptance cases (not executed)
+
+| Case | Priority / gate | Source | Expected behavior |
+|---|---|---|---|
+| FM19 | High / P06-P07 | H22, S03 p52 | Model empty, active and masked states separately; preserve hidden bytes; prevent overwrites of masked records without explicit intent; protect channel 1. |
+| FM20 | High / P07-P09 | H22, H09-H10 | Removing membership leaves the underlying memory intact; any removal or relocation of a memory requires a membership-integrity review before a write is allowed. |
+| FM21 | High / P07-P10 | H23, S03 pp64–67 | Warn for an empty or entirely skipped scan selection; distinguish skip, preferential and bank-link states. Do not automatically rewrite flags. |
+| FM22 | Medium / P07-P10 | H25 | Stable slot identifiers for sorting/filtering; distinguish sorting the display from physical relocation. Duplicate frequencies with distinct tones or modes are not automatically deleted. |
+| FM23 | Medium / P07-P10 | H21, H24, H16 | Clear channel naming and deterministic save/preview UX; preserve global menu masking; display partial parsing failures without destroying the channel grid. |
+| FM24 | High / P03-P04 | H26, S04, C02 | Record cable electrical evidence and actual VID/PID; keep GPS and clone protocols separate; verify clone framing on bench before communication. |
+
+### Scope and limitations
+
+Seven evidence records added (six new source URLs and one additional review segment of H05); six proposed cases. No radio images, executable downloads, firmware, GPS/APRS changes or physical tests. No modern Arch or macOS clone success established. Indexed-only sources and failed screenshot retrievals remain labeled. Colt45 attribution and pinned patch review remain pending. Existing P03/P04 hardware gates and all write interlocks unchanged.
