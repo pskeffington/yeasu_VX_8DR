@@ -27,3 +27,6 @@ Channel lists only on macOS and Arch Linux. No firmware work or APRS configurati
 
 ## VX-8DR target lock
 User confirmed VX-8DR on 2026-12-03. Other models deferred. RPC-Y8R-UF candidate; physical tests pending. Run `cargo test` and `cargo run -- ports` on both hosts. Enumeration does not open ports or identify the radio. See [architecture](docs/ARCHITECTURE.md) and [bench](docs/BENCH.md).
+
+## Standing channel-plan requirement — 2026-12-07
+User-directed policy: catalog all civilian communication channels with complete RX/TX frequency definitions, including amateur, GMRS, FRS, MURS and applicable repeater channels. Default to RX/TX where equipment authorization, operator privileges, band/mode limits and net permissions permit, including amateur emergency networks. Do not impose unnecessary transmit restrictions on authorized channels. Keep aviation, military, public safety, weather broadcasts and other unauthorized services receive-only in the VX-8DR profile. Service-level frequency definitions are independent of equipment-specific transmit eligibility; civilian use alone does not establish authorization. Preserve factory transmit boundaries and existing hardware/write acceptance gates. No firmware modification or transmit restriction bypass. This policy is a documentation requirement, not evidence of hardware validation.
