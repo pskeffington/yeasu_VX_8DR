@@ -1,0 +1,83 @@
+channel,export_name,export_rx_hz,candidate_master_ids,review_status,notes
+1,K1RK,442950000,,pending_source,No source-reviewed match in this pass; preserve slot
+2,AE1TH,442500000,,pending_source,No source-reviewed match in this pass; preserve slot
+3,W1MV,444550000,HAM-010,review_against_master,Frequency match only; compare all fields and identity before editing
+4,N1RCW,444250000,,pending_source,No source-reviewed match in this pass; preserve slot
+5,W1RJC,443800000,,pending_source,No source-reviewed match in this pass; preserve slot
+6,N1JOY,444350000,,pending_source,No source-reviewed match in this pass; preserve slot
+7,WA1GPO,444250000,,pending_source,No source-reviewed match in this pass; preserve slot
+8,KB1FX,449987500,HAM-013,review_against_master,Frequency match only; compare all fields and identity before editing
+9,NS1N,443600000,,pending_source,No source-reviewed match in this pass; preserve slot
+10,WP4US,447225000,,pending_source,No source-reviewed match in this pass; preserve slot
+11,K1MYL,443450000,,pending_source,No source-reviewed match in this pass; preserve slot
+12,W1MV,147180000,HAM-008,review_against_master,Frequency match only; compare all fields and identity before editing
+13,W1AEC,147000000,HAM-014,review_against_master,Frequency match only; compare all fields and identity before editing
+14,K1PBO,146955000,HAM-015,review_against_master,Frequency match only; compare all fields and identity before editing
+15,W1SGL,146730000,,pending_source,No source-reviewed match in this pass; preserve slot
+16,W1SMA,145490000,,pending_source,No source-reviewed match in this pass; preserve slot
+17,WA1GPO,146655000,,pending_source,No source-reviewed match in this pass; preserve slot
+18,AC1M,145250000,HAM-007,review_against_master,Frequency match only; compare all fields and identity before editing
+19,N1ZIZ,146685000,HAM-001,review_against_master,Frequency match only; compare all fields and identity before editing
+20,KB1HJG,147315000,HAM-004,review_against_master,Frequency match only; compare all fields and identity before editing
+21,W1QWT,145390000,HAM-002,review_against_master,Frequency match only; compare all fields and identity before editing
+22,K1VNU,146775000,HAM-003,review_against_master,Frequency match only; compare all fields and identity before editing
+23,KA1GG,147135000,,pending_source,No source-reviewed match in this pass; preserve slot
+24,AC1N,147300000,,pending_source,No source-reviewed match in this pass; preserve slot
+25,WA1NPO,147225000,HAM-009,review_against_master,Frequency match only; compare all fields and identity before editing
+26,W1MV,147180000,HAM-008,review_against_master,Frequency match only; compare all fields and identity before editing
+27,N1OTY,927412500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+28,W1WCF,927425000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+29,WG1U,927450000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+30,WG1U,927462500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+31,N1ZZN,927475000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+32,W1EHT,927625000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+33,W1SMA,927650000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+34,KA1DTA,927687500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+35,N1JFU,927825000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+36,NN1D,927862500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+37,W1WCF,927425000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+38,WG1U,927450000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+39,WG1U,927462500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+40,N1ZZN,927475000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+41,W1EHT,927625000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+42,W1SMA,927650000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+43,KA1DTA,927687500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+44,N1JFU,927825000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+45,NN1D,927862500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+46,N1JFU,927825000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+47,W1AFD,445000000,,pending_source,No source-reviewed match in this pass; preserve slot
+48,W1EAV,147540000,,pending_source,No source-reviewed match in this pass; preserve slot
+49,N1RCW,445900000,,pending_source,No source-reviewed match in this pass; preserve slot
+50,N1KUG,224400000,,pending_source,No source-reviewed match in this pass; preserve slot
+51,K1USN,53330000,HAM-006,review_against_master,Frequency match only; compare all fields and identity before editing
+52,K1PBO,443500000,,pending_source,No source-reviewed match in this pass; preserve slot
+53,N1YHS,53010000,,pending_source,No source-reviewed match in this pass; preserve slot
+54,N1ZZN,224060000,HAM-011,review_against_master,Frequency match only; compare all fields and identity before editing
+55,N1YHS,147375000,HAM-017,review_against_master,Frequency match only; compare all fields and identity before editing
+56,N1YHS,53010000,,pending_source,No source-reviewed match in this pass; preserve slot
+57,N1YHS,147375000,HAM-017,review_against_master,Frequency match only; compare all fields and identity before editing
+58,N1YHS,444200000,,pending_source,No source-reviewed match in this pass; preserve slot
+59,K1PIG,443200000,,pending_source,No source-reviewed match in this pass; preserve slot
+60,N1DZD,447075000,,pending_source,No source-reviewed match in this pass; preserve slot
+61,KA1LCR,224600000,,pending_source,No source-reviewed match in this pass; preserve slot
+62,N1KTD,448875000,,pending_source,No source-reviewed match in this pass; preserve slot
+63,K1GUG,53030000,,pending_source,No source-reviewed match in this pass; preserve slot
+64,K1GUG,53030000,,pending_source,No source-reviewed match in this pass; preserve slot
+65,W1AEC,927837500,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+66,W1AFD,146415000,,pending_source,No source-reviewed match in this pass; preserve slot
+67,W1GAS-L,147480000,,pending_source,No source-reviewed match in this pass; preserve slot
+68,NS1N-R,443600000,,pending_source,No source-reviewed match in this pass; preserve slot
+69,N1DRS-L,146565000,,pending_source,No source-reviewed match in this pass; preserve slot
+70,N1BHH-L,144350000,,pending_source,No source-reviewed match in this pass; preserve slot
+71,W1GAS-R,146475000,,pending_source,No source-reviewed match in this pass; preserve slot
+72,K3RQ-R,144000000,,pending_source,No source-reviewed match in this pass; preserve slot
+73,N1RCW-L,147435000,,pending_source,No source-reviewed match in this pass; preserve slot
+74,NB1MA,145110000,,pending_source,No source-reviewed match in this pass; preserve slot
+75,NS1N,927825000,,rx_only_model_check,900 MHz outside stock transmit bands; verify receiver variant; never infer TX from duplex
+76,KEC73,162550000,WX-7,review_against_master,Frequency match only; compare all fields and identity before editing
+77,KHB35,162475000,WX-4,review_against_master,Frequency match only; compare all fields and identity before editing
+78,WG1U,147315000,HAM-004,review_against_master,Frequency match only; compare all fields and identity before editing
+79,WG1U,145280000,,pending_source,No source-reviewed match in this pass; preserve slot
+80,K1VNU,146775000,HAM-003,review_against_master,Frequency match only; compare all fields and identity before editing
+81,K1VNU,146775000,HAM-003,review_against_master,Frequency match only; compare all fields and identity before editing
+82,N1RCW,223420000,,pending_source,No source-reviewed match in this pass; preserve slot
