@@ -33,6 +33,8 @@ Manual: printed pp. 47–50, 148, 151; see also [forum evidence H21](../research
 
 ## 3. Program a working image in CHIRP
 
+**Operator-confirmed workflow (2026-12-11):** CHIRP handles radio transfer. Use the existing downloaded VX-8DR image, not a new blank image. Preserve the original [uploaded CSV](../profiles/radio_exports/VX-8DR-20261210_radio_export_memories.csv) and edit the same working filename from the [master channel register](../profiles/local_channel_master.csv). Its custom 15-column header is not the standard CHIRP generic CSV header. If the existing exporter/importer accepts the file, use that established path; otherwise apply only the validated field changes to the corresponding slots in CHIRP's radio-specific memory grid. Do not import the research master directly. CHIRP cannot upload CSV directly: it uploads the model-specific image. See [CHIRP CSV HowTo](https://chirpmyradio.com/projects/chirp/wiki/CSV_HowTo) and [Beginners Guide](https://chirpmyradio.com/projects/chirp/wiki/Beginners_Guide). No new programmer is required.
+
 1. Open the verified original DR image and save a separate working copy.
 2. Review occupied and masked slots before choosing the destination. Do not overwrite a hidden memory.
 3. Enter or edit only the intended channel fields. CHIRP uses MHz for frequencies and offsets; the repository profile uses integer Hz. Divide Hz by 1,000,000. CTCSS tenths-of-Hz values must be divided by 10.
